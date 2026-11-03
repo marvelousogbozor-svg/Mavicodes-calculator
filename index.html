@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+<body>
+
+    <div class="cal">
+            <div>
+                <input id="display" type="text" readonly>
+            </div>
+
+
+            <div class="keys">
+                <button class="cal-btn" id="ac" onclick="cleardisplay()" >AC</button>
+                <button class="cal-btn" class="del" onclick="del()" >Del</button>
+
+                <button class="cal-btn" onclick="appenddisplay('00')" >00</button>
+                <button class="cal-btn" onclick="appenddisplay('/')" >÷</button>
+                <button class="cal-btn" onclick="appenddisplay('7')" >7</button>
+                <button class="cal-btn" onclick="appenddisplay('8')" >8</button>
+                <button class="cal-btn" onclick="appenddisplay('9')" >9</button>
+                <button class="cal-btn" onclick="appenddisplay('*')" >×</button>
+                <button class="cal-btn" onclick="appenddisplay('*')" >4</button>
+                <button class="cal-btn" onclick="appenddisplay('5')" >5</button>
+                <button class="cal-btn" onclick="appenddisplay('6')" >6</button>
+                <button class="cal-btn" onclick="appenddisplay('-')" >–</button>
+                <button class="cal-btn" onclick="appenddisplay('1')" >1</button>
+                <button class="cal-btn" onclick="appenddisplay('2')" >2</button>
+                <button class="cal-btn" onclick="appenddisplay('3')" >3</button>
+                <button class="cal-btn" onclick="appenddisplay('+')" >+</button>
+                <button class="cal-btn" onclick="appenddisplay('0')" >0</button>
+                <button class="cal-btn" onclick="appenddisplay('.')" >.</button>
+
+
+                <button class="cal-btn" onclick="calculate()" >=</button>
+            </div>   
+    </div>
+    
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

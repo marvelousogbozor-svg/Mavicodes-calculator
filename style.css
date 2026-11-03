@@ -1,0 +1,74 @@
+body{
+    margin: 0px;
+    background-color: rgb(217, 214, 214);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.cal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    width: 70vw;
+    background-color: hsl(246, 16%, 25%);
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px black;
+}
+
+.keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+
+
+}
+
+.cal-btn{
+    height: 60px;
+    width: 60px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.cal-btn:hover{
+    background-color: hsl(0, 0%, 10%);
+}
+
+.cal-btn:active{
+    background-color: hsl(0, 0%, 15%);
+}
+
+
+#display{
+    text-align: end;
+    padding-right: 10px;
+    width: 250px;
+    height:50px;
+    background-color: hsl(246, 16%, 50%);
+    border: none;
+    margin-bottom: 5px;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+
+}
+
+#ac{
+    background-color: hsl(0, 94%, 55%);
+}
+
+#ac:hover{
+    background-color: hsl(0, 94%, 45%);
+}
+#ac:active{
+    background-color: hsl(0, 94%, 35%);
+}
